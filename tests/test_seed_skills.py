@@ -149,22 +149,18 @@ def test_architecture_skills_render_with_their_references(repo):
     assert "## Response Approach" in rendered(repo, "sf-architect-review")
 
 
-def test_the_taste_skills_share_one_configurable_canvas_folder(repo):
+def test_extract_taste_puts_its_canvases_and_refining_steps_in_the_configured_folder(repo):
     seeded(repo)
     make_config(
         repo,
-        shared_params={"output_dir": "design/canvases"},
-        skills=[{"from": "./skills/extract-taste"}, {"from": "./skills/refine-taste"}],
+        skills=[{"from": "./skills/extract-taste", "params": {"output_dir": "design/canvases"}}],
         targets={},
     )
     build_and_write(repo)
-    for name in ("sf-extract-taste", "sf-refine-taste"):
-        output = rendered(repo, name)
-        assert "design/canvases/<slug>/index.html" in output
-        assert "canvas already in taste/" not in output
-        assert "`taste/" not in output
-    # refine-taste runs extract-taste's files from the folder rendered beside it
-    refine = repo / ".agents/skills/sf-refine-taste"
-    assert "<this folder>/../sf-extract-taste" in rendered(repo, "sf-refine-taste")
-    for file in ("measure.mjs", "canvas/canvas.js", "canvas/annotate.js"):
-        assert (refine / "../sf-extract-taste" / file).is_file()
+    folder = repo / ".agents/skills/sf-extract-taste"
+    for text in (rendered(repo, "sf-extract-taste"), (folder / "refine.md").read_text()):
+        assert "design/canvases/<slug>" in text
+        assert "`taste/" not in text
+        assert "params.output_dir" not in text
+    for file in ("measure.mjs", "canvas/canvas.js", "session.mjs", "session.js", "versions.html"):
+        assert (folder / file).is_file()
