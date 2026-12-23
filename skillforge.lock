@@ -39,6 +39,10 @@ skills:
     from: ./skills/eli5
     version: 1.0.0
     source_hash: sha256:9f53f517c8c0633b425f037e59444ecc0cdb3c4f0176917b092232814deda831
+  sf-extract-taste:
+    from: ./skills/extract-taste
+    version: 1.0.0
+    source_hash: sha256:c618a43d3481424abc3f522b7a611219b6bcf73af7c1c82cb4a7521646b91595
   sf-frontend-design:
     from: ./skills/frontend-design
     version: 1.0.0
@@ -63,6 +67,10 @@ skills:
     from: ./skills/markdown-kanban
     version: 1.1.0
     source_hash: sha256:dd646187a52bc80e39a99c404e8d1c787ae03e4ee482b7a28125c469da44aa07
+  sf-refine-taste:
+    from: ./skills/refine-taste
+    version: 1.0.0
+    source_hash: sha256:4141a1dc9f441727ee841db4c49ecc46543e980e093d3fc64615c0249ec888c3
   sf-security-audit:
     from: ./skills/security-audit
     version: 1.0.0
@@ -88,6 +96,12 @@ outputs:
   .agents/skills/sf-dev-style/SKILL.md: sha256:c14f034b104e1884025e736879d88f69c7b50c6eaaedba3f880ae0b27ef5fbbb
   .agents/skills/sf-eli12/SKILL.md: sha256:29701d00a75c056f3467f368957e79d1cf287828b5425a29a0bc625205ef0dc2
   .agents/skills/sf-eli5/SKILL.md: sha256:ede6aa581d50ee396f0ed2f680ba5a5e25378670ba5df886de688dcd4287e1f7
+  .agents/skills/sf-extract-taste/LICENSE.txt: sha256:c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b
+  .agents/skills/sf-extract-taste/SKILL.md: sha256:93b4abeacd2a89509200c7174a3cb97139020c5bc2a960f15544bc759e32a8c4
+  .agents/skills/sf-extract-taste/canvas/annotate.js: sha256:bdc6c6eee7a020c390738dd186e13680208904d33b3cc4c994c0af99afb1d62a
+  .agents/skills/sf-extract-taste/canvas/canvas.js: sha256:4a0af5a1eb2d34d6c76730dfc38065d520d39ae4800ca206e9b313cdf2d96868
+  .agents/skills/sf-extract-taste/canvas/index.html: sha256:85113ffd9e9e281ec53b96eb473244199e0762ad9c8772e2c3354a0f6d32aa89
+  .agents/skills/sf-extract-taste/measure.mjs: sha256:14d2f04e4f7094986583c2cd5eefce4ad400a181f95f35077fee4abc017eb150
   .agents/skills/sf-frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
   .agents/skills/sf-frontend-design/SKILL.md: sha256:36f18d481c6d1a3b55dde4f9357a729a25e987a7461a4c310eebfcb354a3cbd4
   .agents/skills/sf-grill-me/SKILL.md: sha256:28035ca2407f0ccd52af7156087ec6b7043e070a9136fe66bfe186503682c59d
@@ -97,6 +111,11 @@ outputs:
   .agents/skills/sf-live-flowchart/assets/view.html: sha256:1ff4cfc68faca7d4a8181424d10afd2cfce8e2437649e08e15ef6409ca8caf57
   .agents/skills/sf-live-flowchart/scripts/flow.py: sha256:bcd7b1e61f78396c7584ebd52d6196fa2c2e57f95948bbb03396ed48f7fc3f66
   .agents/skills/sf-markdown-kanban/SKILL.md: sha256:4b2c978c9b64b1fa1331387aa76ebc298cf417a753240685fd1498608fbbaf04
+  .agents/skills/sf-refine-taste/LICENSE.txt: sha256:c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b
+  .agents/skills/sf-refine-taste/SKILL.md: sha256:85b8701e357888f57ead720fb9af97d0921caffc048c207a830e9b7ccdf00bbf
+  .agents/skills/sf-refine-taste/session.js: sha256:2797d20e8ee07aaac9ad0b4888fbf937c40355b4fb994d323d82a997b69c5157
+  .agents/skills/sf-refine-taste/session.mjs: sha256:143e430f0fcbb9b8775230aca3f1f98ab8da2d488c1a2882eb60f6529c2f47f4
+  .agents/skills/sf-refine-taste/versions.html: sha256:2243395603864ca844ae41ba390626e342c565341dd5a87abc93aa7cafae30b3
   .agents/skills/sf-security-audit/AI-AND-LLM.md: sha256:7335a95c43554eadefcf03ece639291bb0e038c398a179299e3887ffe06bd2ef
   .agents/skills/sf-security-audit/ATTACK-CLASSES.md: sha256:3ee4f00c6e8c9dcf6dd02dd5ac2a4ceb322e2085f3e9fbe79cf0c6330bc7ef83
   .agents/skills/sf-security-audit/CLIENT-SIDE.md: sha256:613f6b98f86083e045525c5b60154ffdab122bac35f1e05eb17488e6e453370c
@@ -152,6 +171,12 @@ outputs:
   .claude/skills/sf-dev-style/SKILL.md: sha256:c14f034b104e1884025e736879d88f69c7b50c6eaaedba3f880ae0b27ef5fbbb
   .claude/skills/sf-eli12/SKILL.md: sha256:29701d00a75c056f3467f368957e79d1cf287828b5425a29a0bc625205ef0dc2
   .claude/skills/sf-eli5/SKILL.md: sha256:ede6aa581d50ee396f0ed2f680ba5a5e25378670ba5df886de688dcd4287e1f7
+  .claude/skills/sf-extract-taste/LICENSE.txt: sha256:c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b
+  .claude/skills/sf-extract-taste/SKILL.md: sha256:93b4abeacd2a89509200c7174a3cb97139020c5bc2a960f15544bc759e32a8c4
+  .claude/skills/sf-extract-taste/canvas/annotate.js: sha256:bdc6c6eee7a020c390738dd186e13680208904d33b3cc4c994c0af99afb1d62a
+  .claude/skills/sf-extract-taste/canvas/canvas.js: sha256:4a0af5a1eb2d34d6c76730dfc38065d520d39ae4800ca206e9b313cdf2d96868
+  .claude/skills/sf-extract-taste/canvas/index.html: sha256:85113ffd9e9e281ec53b96eb473244199e0762ad9c8772e2c3354a0f6d32aa89
+  .claude/skills/sf-extract-taste/measure.mjs: sha256:14d2f04e4f7094986583c2cd5eefce4ad400a181f95f35077fee4abc017eb150
   .claude/skills/sf-frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
   .claude/skills/sf-frontend-design/SKILL.md: sha256:36f18d481c6d1a3b55dde4f9357a729a25e987a7461a4c310eebfcb354a3cbd4
   .claude/skills/sf-grill-me/SKILL.md: sha256:28035ca2407f0ccd52af7156087ec6b7043e070a9136fe66bfe186503682c59d
@@ -161,6 +186,11 @@ outputs:
   .claude/skills/sf-live-flowchart/assets/view.html: sha256:1ff4cfc68faca7d4a8181424d10afd2cfce8e2437649e08e15ef6409ca8caf57
   .claude/skills/sf-live-flowchart/scripts/flow.py: sha256:bcd7b1e61f78396c7584ebd52d6196fa2c2e57f95948bbb03396ed48f7fc3f66
   .claude/skills/sf-markdown-kanban/SKILL.md: sha256:4b2c978c9b64b1fa1331387aa76ebc298cf417a753240685fd1498608fbbaf04
+  .claude/skills/sf-refine-taste/LICENSE.txt: sha256:c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b
+  .claude/skills/sf-refine-taste/SKILL.md: sha256:85b8701e357888f57ead720fb9af97d0921caffc048c207a830e9b7ccdf00bbf
+  .claude/skills/sf-refine-taste/session.js: sha256:2797d20e8ee07aaac9ad0b4888fbf937c40355b4fb994d323d82a997b69c5157
+  .claude/skills/sf-refine-taste/session.mjs: sha256:143e430f0fcbb9b8775230aca3f1f98ab8da2d488c1a2882eb60f6529c2f47f4
+  .claude/skills/sf-refine-taste/versions.html: sha256:2243395603864ca844ae41ba390626e342c565341dd5a87abc93aa7cafae30b3
   .claude/skills/sf-security-audit/AI-AND-LLM.md: sha256:7335a95c43554eadefcf03ece639291bb0e038c398a179299e3887ffe06bd2ef
   .claude/skills/sf-security-audit/ATTACK-CLASSES.md: sha256:3ee4f00c6e8c9dcf6dd02dd5ac2a4ceb322e2085f3e9fbe79cf0c6330bc7ef83
   .claude/skills/sf-security-audit/CLIENT-SIDE.md: sha256:613f6b98f86083e045525c5b60154ffdab122bac35f1e05eb17488e6e453370c
@@ -200,4 +230,4 @@ outputs:
   .claude/skills/sf-skill-creator/scripts/run_eval.py: sha256:43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f
   .claude/skills/sf-skill-creator/scripts/run_loop.py: sha256:7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21
   .claude/skills/sf-skill-creator/scripts/utils.py: sha256:3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1
-  AGENTS.md#skillforge: sha256:46b0a08b9484809ac44b6d4ce8ce6d4d7ce6c796008ab1b753a37c05bf32c8f7
+  AGENTS.md#skillforge: sha256:5997ccecc40ac7f58ce1d9a1662dfa8cc30017e618731134e2c9bb94e79728fc

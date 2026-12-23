@@ -101,6 +101,8 @@ params and marks the passages consumers are allowed to change. See
 | [`deepseek-paraphrase`](skills/deepseek-paraphrase/SKILL.md) | Reword text with DeepSeek through a script, keeping meaning and structure |
 | [`security-audit`](skills/security-audit/SKILL.md) | Source-first security review or full multi-agent audit, with validators for its findings |
 | [`live-flowchart`](skills/live-flowchart/SKILL.md) | Draw the code as live flowcharts in a claude.ai Artifact, checked against the repository, with build progress on the boxes |
+| [`extract-taste`](skills/extract-taste/SKILL.md) | Turn a site, image, video or app into a canvas of its taste in real code, measured with a script |
+| [`refine-taste`](skills/refine-taste/SKILL.md) | Bring a taste canvas closer to its source, one version at a time, steered by comments on the page. Needs `extract-taste` |
 
 `eli5` is adapted from [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community)
 under the Apache-2.0 licence; attribution travels with the rendered output and the licence text
@@ -110,7 +112,9 @@ adapted from [mattpocock/skills](https://github.com/mattpocock/skills), `archite
 [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills), `architect-review` from
 [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills), and `markdown-kanban` from
 [holooooo/markdown-kanban](https://github.com/holooooo/markdown-kanban), all MIT. `security-audit` is from
-[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), MIT, with the licence bundled. `frontend-design` and
+[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), MIT, with the licence bundled. `extract-taste` and
+`refine-taste` are adapted from [ibelick/skills](https://github.com/ibelick/skills) by Julien Thibeaut, MIT, with the
+licence bundled alongside each. `frontend-design` and
 `skill-creator` are from [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0, with the
 licence bundled alongside each.
 

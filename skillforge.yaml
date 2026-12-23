@@ -23,6 +23,8 @@ skills:
   - from: ./skills/deepseek-paraphrase
   - from: ./skills/security-audit
   - from: ./skills/live-flowchart
+  - from: ./skills/extract-taste
+  - from: ./skills/refine-taste
 
 targets:
   claude-code: {}
